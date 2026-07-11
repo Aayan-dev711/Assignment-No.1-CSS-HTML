@@ -1,0 +1,41 @@
+body{
+background-color: black;
+}
+ h1{ 
+   text-transform: uppercase;
+   font-family: 'Courier New',  Courier, monospace;
+   color: rgb(0, 255, 132);
+   text-align: center;
+   letter-spacing: 10px;
+   text-decoration: underline;  
+}
+h2{
+    color:rgb(255, 215, 0);
+    text-align: center;
+    word-spacing: 10px;
+
+}
+a{
+color:rgb(36, 87, 92);
+    text-align: center;
+    word-spacing: 10px;
+}
+table{
+ color:rgb(2, 252, 210);
+    text-align: center;
+    word-spacing: 10px;
+}
+table{
+border-color: rgb(0,0,0)
+}
+h3{
+color:rgb(56, 108, 118);
+    text-align: center;
+    word-spacing: 10px;
+}
+h1{
+color:rgb(28, 118, 3);
+    text-align: center;
+    word-spacing: 10px;
+
+}
